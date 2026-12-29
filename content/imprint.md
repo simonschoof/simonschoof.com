@@ -13,11 +13,12 @@ Information in accordance with Section 5 TMG
 
 Simon Schoof
 
-c/o AutorenServices.de
+c/o POSTFLEX PFX-347-843
 
-Birkenallee 24
+Emsdettener Straße 10
 
-36037 Fulda
+48268 Greven
+
 
 **Contact Information**
 
