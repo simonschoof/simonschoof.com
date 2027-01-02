@@ -397,19 +397,15 @@ nav ul li>a:only-child::after {
 
 .hero {
   background: #222;
-  background-size: 100%;
-  background-repeat: no-repeat;
   color: #eeeeee;
   display: flex;
   justify-content: center;
   text-align: center;
-  background-image: url("../images/hero_background_hafen.webp"); 
 }
 
 /* Larger than desktop */
 @media (min-width: 1150px) {
   .hero {
-    background-image: url("../images/hero_background_hafen_large.webp");
     min-height: 250px;
   }
 }
